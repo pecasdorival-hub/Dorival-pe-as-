@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorival Peças | Manutenção Automotiva e Acessórios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Cabeçalho / Navegação -->
+    <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa-solid fa-gears text-amber-500 text-3xl"></i>
+                <div>
+                    <h1 class="text-2xl font-bold tracking-wider">DORIVAL <span class="text-amber-500">PEÇAS</span></h1>
+                    <p class="text-xs text-gray-400">Mecânica, Acessórios & Atacado</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-6 items-center">
+                <a href="#servicos" class="hover:text-amber-500 transition">Serviços</a>
+                <a href="#atacado" class="hover:text-amber-500 transition">Atacado de Peças</a>
+                <a href="#contato" class="hover:text-amber-500 transition">Contato</a>
+                <a href="dashboard.html" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-4 py-2 rounded-lg transition flex items-center gap-2">
+                    <i class="fa-solid fa-lock"></i> Área do Funcionário
+                </a>
+            </nav>
+            <!-- Menu Mobile -->
+            <a href="dashboard.html" class="md:hidden bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded text-sm">
+                <i class="fa-solid fa-user-gear"></i> Equipe
+            </a>
+        </div>
+    </header>
+
+    <!-- Banner Principal (Hero) -->
+    <section class="bg-slate-800 text-white py-20 px-4 border-b-4 border-amber-500">
+        <div class="container mx-auto max-w-5xl text-center">
+            <span class="bg-amber-500/20 text-amber-400 border border-amber-500/40 px-3 py-1 rounded-full text-sm font-semibold">
+                Qualidade e Confiança Automotiva
+            </span>
+            <h2 class="text-4xl md:text-5xl font-extrabold mt-4 mb-6 leading-tight">
+                Manutenção Mecânica Especializada e Venda de Peças no Atacado
+            </h2>
+            <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+                Soluções completas para o seu veículo: reparação mecânica, instalação de acessórios e fornecimento de peças novas com agilidade e garantia.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contato" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-4 rounded-lg text-lg transition shadow-lg">
+                    Solicitar Orçamento
+                </a>
+                <a href="#servicos" class="bg-slate-700 hover:bg-slate-600 text-white font-semibold px-8 py-4 rounded-lg text-lg transition">
+                    Conhecer Serviços
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços (Baseada no CNAE) -->
+    <section id="servicos" class="py-16 px-4 container mx-auto max-w-6xl">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl font-bold text-slate-900">Nossas Especialidades</h3>
+            <div class="w-20 h-1 bg-amber-500 mx-auto mt-3"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-slate-900 hover:shadow-xl transition">
+                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-wrench"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3 text-slate-900">Manutenção e Reparação Mecânica</h4>
+                <p class="text-gray-600 leading-relaxed">
+                    Diagnóstico completo, revisão preventiva, motor, suspensão, freios e troca de óleo para veículos automotores com equipe técnica qualificada.
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-amber-500 hover:shadow-xl transition">
+                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-car-battery"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3 text-slate-900">Instalação e Reparo de Acessórios</h4>
+                <p class="text-gray-600 leading-relaxed">
+                    Instalação profissional, manutenção e reparação de acessórios automotivos, sistemas elétricos, iluminação, som e equipamentos de segurança.
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div id="atacado" class="bg-white p-8 rounded-xl shadow-md border-t-4 border-slate-900 hover:shadow-xl transition">
+                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3 text-slate-900">Comércio por Atacado</h4>
+                <p class="text-gray-600 leading-relaxed">
+                    Fornecimento de peças e acessórios novos para veículos automotores. Estoque variado com condições especiais para oficinas, frotistas e lojistas.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato / Orçamento -->
+    <section id="contato" class="bg-slate-100 py-16 px-4">
+        <div class="container mx-auto max-w-4xl bg-white rounded-2xl shadow-lg overflow-hidden grid md:grid-cols-2">
+            <div class="bg-slate-900 text-white p-8 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Fale com a Dorival Peças</h3>
+                    <p class="text-gray-300 mb-6 text-sm">
+                        Precisa de uma peça no atacado ou agendar uma revisão mecânica? Envie uma mensagem para nossa equipe.
+                    </p>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-building text-amber-500"></i>
+                            <span><strong>CNPJ:</strong> 29.029.753/0001-01</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-amber-500 text-lg"></i>
+                            <span>Atendimento Comercial & Oficina</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-clock text-amber-500"></i>
+                            <span>Seg a Sex: 08h às 18h | Sáb: 08h às 12h</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-8 pt-6 border-t border-slate-700 text-xs text-gray-400">
+                    Dorival Peças - Todos os direitos reservados.
+                </div>
+            </div>
+
+            <div class="p-8">
+                <form onsubmit="enviarWhatsApp(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Seu Nome / Empresa</label>
+                        <input type="text" id="nome" required class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:border-amber-500" placeholder="Ex: João Silva">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Tipo de Atendimento</label>
+                        <select id="tipo" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:border-amber-500">
+                            <option value="Manutenção Mecânica">Manutenção / Reparação Mecânica</option>
+                            <option value="Acessórios">Instalação / Reparo de Acessórios</option>
+                            <option value="Cotação Atacado">Cotação de Peças (Atacado)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Veículo ou Peça Desejada</label>
+                        <textarea id="mensagem" rows="3" required class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:border-amber-500" placeholder="Descreva o serviço ou a peça..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Enviar via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-slate-950 text-gray-400 py-8 px-4 text-center text-sm">
+        <p class="font-semibold text-white">DORIVAL PEÇAS</p>
+        <p class="mt-1">CNPJ: 29.029.753/0001-01</p>
+        <p class="mt-1 text-xs">Manutenção Mecânica • Acessórios Automotivos • Comércio por Atacado de Peças Novas</p>
+    </footer>
+
+    <script>
+        function enviarWhatsApp(e) {
+            e.preventDefault();
+            const nome = document.getElementById('nome').value;
+            const tipo = document.getElementById('tipo').value;
+            const msg = document.getElementById('mensagem').value;
+            // Substitua o número abaixo pelo WhatsApp real da loja (com DDI 55 e DDD)
+            const telefone = "5511999999999"; 
+            const texto = `Olá, Dorival Peças! Meu nome é *${nome}*.\n*Assunto:* ${tipo}\n*Detalhes:* ${msg}`;
+            window.open(`https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
